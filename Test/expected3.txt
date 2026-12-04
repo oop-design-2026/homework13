@@ -1,0 +1,54 @@
+=== Problem 1: Lambda Expression ===
+[Part 1] Basic syntax
+Hello, Charlie!
+add(10, 3) = 13
+divide(10, 3) = 3.33333
+divide(10, 0) = 0
+[Part 2] Capture: value / value + mutable / reference
+defined with counter = 42, step = 1
+counter changed to 0
+byValue        : 43 43 | counter = 0
+byValueMutable : 43 44 | counter = 0
+byReference    : 1 2 | counter = 2
+[Part 3] Default capture: [=] / [&]
+defined with bonus = 7
+bonus changed to -2
+total = 0, recorded = 0, average = 0
+=== Problem 2: STL Containers & Algorithms ===
+[records: vector<Student>]
+Mina 20250002 100
+Jun 20250001 59
+Mina 20250002 70
+Jun 20250001 61
+Sora 20250003 100
+[collectIds: set<int>]
+3 students: 20250001 20250002 20250003
+[keepBest: map<int, Student>]
+20250001 -> Jun 61
+20250002 -> Mina 100
+20250003 -> Sora 100
+[sortByScore: Lambda vs ByScore Functor]
+Mina 20250002 100
+Sora 20250003 100
+Jun 20250001 61
+same as ByScore: yes
+[sortByName]
+Jun 20250001 61
+Mina 20250002 100
+Sora 20250003 100
+[highest / closestTo]
+highest: Mina 20250002 100
+closest to 100: Mina 20250002 100
+[applyBonus: +0, max 100]
+Mina 20250002 100
+Sora 20250003 100
+Jun 20250001 61
+[ranking after bonus]
+Mina 20250002 100
+Sora 20250003 100
+Jun 20250001 61
+ranking changed: no
+[findById / rankOf]
+20250001 -> Jun 61, rank 3 -> 3
+20250003 -> Sora 100, rank 2 -> 2
+1 -> not found

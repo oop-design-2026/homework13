@@ -1,0 +1,4 @@
+*.dSYM/
+*.o
+hw8_main
+hw8_answer

@@ -1,0 +1,69 @@
+=== Problem 1: Lambda Expression ===
+[Part 1] Basic syntax
+Hello, Alice!
+add(7, 2) = 9
+divide(7, 2) = 3.5
+divide(7, 0) = 0
+[Part 2] Capture: value / value + mutable / reference
+defined with counter = 10, step = 5
+counter changed to 100
+byValue        : 15 15 | counter = 100
+byValueMutable : 15 20 | counter = 100
+byReference    : 105 110 | counter = 110
+[Part 3] Default capture: [=] / [&]
+defined with bonus = 5
+bonus changed to 10
+80 -> [=] 85, [&] 90
+95 -> [=] 100, [&] 105
+72 -> [=] 77, [&] 82
+total = 277, recorded = 3, average = 92.3333
+=== Problem 2: STL Containers & Algorithms ===
+[records: vector<Student>]
+Charlie 20240004 70
+Alice 20240003 92
+Bob 20240001 85
+Charlie 20240004 85
+David 20240002 52
+Bob 20240001 80
+Eve 20240005 97
+[collectIds: set<int>]
+5 students: 20240001 20240002 20240003 20240004 20240005
+[keepBest: map<int, Student>]
+20240001 -> Bob 85
+20240002 -> David 52
+20240003 -> Alice 92
+20240004 -> Charlie 85
+20240005 -> Eve 97
+[sortByScore: Lambda vs ByScore Functor]
+Eve 20240005 97
+Alice 20240003 92
+Bob 20240001 85
+Charlie 20240004 85
+David 20240002 52
+same as ByScore: yes
+[sortByName]
+Alice 20240003 92
+Bob 20240001 85
+Charlie 20240004 85
+David 20240002 52
+Eve 20240005 97
+[highest / closestTo]
+highest: Eve 20240005 97
+closest to 80: Bob 20240001 85
+[applyBonus: +5, max 100]
+Eve 20240005 100
+Alice 20240003 97
+Bob 20240001 90
+Charlie 20240004 90
+David 20240002 57
+[ranking after bonus]
+Eve 20240005 100
+Alice 20240003 97
+Bob 20240001 90
+Charlie 20240004 90
+David 20240002 57
+ranking changed: no
+[findById / rankOf]
+20240004 -> Charlie 85, rank 4 -> 4
+20240002 -> David 52, rank 5 -> 5
+20249999 -> not found

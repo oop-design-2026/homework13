@@ -1,0 +1,39 @@
+=== Problem 3: Factory Method Pattern ===
+[Part 1] Concrete Creators
+[play] Knight created
+Knight | Name: Arthur | HP: 120
+Knight Arthur attacks with sword! Deals 15 damage.
+[Knight] destructor: Arthur
+[Character] destructor: Arthur
+[play] Wizard created
+Wizard | Name: Merlin | HP: 80
+Wizard Merlin casts a spell! Deals 30 damage.
+[Wizard] destructor: Merlin
+[Character] destructor: Merlin
+[play] Archer created
+Archer | Name: Robin | HP: 100
+Archer Robin shoots an arrow! Deals 20 damage.
+[Archer] destructor: Robin
+[Character] destructor: Robin
+[Part 2] Creator Interface
+[play] Archer created
+Archer | Name: Robin | HP: 100
+Archer Robin shoots an arrow! Deals 20 damage.
+[Archer] destructor: Robin
+[Character] destructor: Robin
+[play] Knight created
+Knight | Name: Arthur | HP: 120
+Knight Arthur attacks with sword! Deals 15 damage.
+[Knight] destructor: Arthur
+[Character] destructor: Arthur
+[play] Wizard created
+Wizard | Name: Merlin | HP: 80
+Wizard Merlin casts a spell! Deals 30 damage.
+[Wizard] destructor: Merlin
+[Character] destructor: Merlin
+[Part 3] Extension: HealerCreator
+[play] Healer created
+Healer | Name: Mercy | HP: 90
+Healer Mercy swings a staff! Deals 8 damage.
+[Healer] destructor: Mercy
+[Character] destructor: Mercy
