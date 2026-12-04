@@ -119,9 +119,6 @@ void sortByName(vector<Student>& v) {
 //   성적이 가장 높은 학생을 반환합니다. (v 는 비어 있지 않습니다.)
 //   최고 성적이 여러 명이면 v 에서 "앞쪽에 있는" 학생을 반환합니다.
 //   사용: max_element + Lambda Comparator
-//   - max_element 는 iterator 를 반환합니다.
-//   - Comparator 는 "a 가 b 보다 작다" 를 판단해야 합니다.
-//     같은 값일 때 true 를 반환하면 어떤 학생이 선택될지 생각해 보세요.
 Student highest(const vector<Student>& v) {
     // TODO
     return {};
@@ -131,8 +128,6 @@ Student highest(const vector<Student>& v) {
 //   성적이 target 에 가장 가까운(차이의 절댓값이 가장 작은) 학생을 반환합니다.
 //   가장 가까운 학생이 여러 명이면 v 에서 앞쪽에 있는 학생을 반환합니다.
 //   사용: min_element + target 을 Capture 한 Lambda, abs()
-//   - 지난주 CloserTo(target) Functor 는 target 을 Member Variable 로 기억했습니다.
-//     Lambda 에서는 무엇이 Member Variable 의 역할을 대신할까요?
 Student closestTo(const vector<Student>& v, int target) {
     // TODO
     return {};
@@ -148,7 +143,6 @@ Student closestTo(const vector<Student>& v, int target) {
 //   단, 점수는 maxScore 를 넘을 수 없습니다.     예) 97 + 5, max 100 → 100
 //   순서는 v 와 같아야 합니다. (다시 정렬하지 마세요.)
 //   사용: transform + bonus, maxScore 를 Capture 한 Lambda, min()
-//   - Lambda 는 Student 를 받아 점수가 바뀐 Student 를 반환합니다.
 vector<Student> applyBonus(const vector<Student>& v, int bonus, int maxScore) {
     // TODO
     return {};
@@ -167,10 +161,6 @@ const Student* findById(const map<int, Student>& best, int id) {
 //   ranked 는 성적 순으로 정렬된 vector 입니다.
 //   학번이 id 인 학생이 몇 번째(1부터 시작) 에 있는지 반환합니다. 없으면 0.
 //   사용: transform, std::find, iterator 연산
-//   1) transform 으로 ranked 에서 학번만 뽑아 vector<int> 를 만듭니다.
-//   2) std::find(begin, end, id) 로 위치(iterator) 를 찾습니다.
-//   3) (찾은 iterator - begin) 으로 몇 번째인지 계산합니다.
-//   - 등수는 "순서" 의 정보이므로 Key 로 정렬된 map 으로는 알 수 없습니다.
 int rankOf(const vector<Student>& ranked, int id) {
     // TODO
     return 0;
